@@ -1,0 +1,9 @@
+[Defines]
+  INF_VERSION    = 0x00010005
+  BASE_NAME      = PILProxyDxe
+  FILE_GUID      = 8cf9c920-d5e6-4dac-bef9-6e6a4eec7add
+  MODULE_TYPE    = DXE_DRIVER
+  VERSION_STRING = 1.0
+
+[Binaries]
+  PE32|PILProxyDxe.efi|*

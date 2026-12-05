@@ -1,0 +1,9 @@
+[Defines]
+  INF_VERSION    = 0x00010005
+  BASE_NAME      = VcsDxe
+  FILE_GUID      = 8bd3b475-401a-4b0b-9315-edee61a1eae5
+  MODULE_TYPE    = DXE_DRIVER
+  VERSION_STRING = 1.0
+
+[Binaries]
+  PE32|VcsDxe.efi|*

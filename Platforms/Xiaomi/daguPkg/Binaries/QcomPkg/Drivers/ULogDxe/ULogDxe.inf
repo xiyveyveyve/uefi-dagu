@@ -1,0 +1,9 @@
+[Defines]
+  INF_VERSION    = 0x00010005
+  BASE_NAME      = ULogDxe
+  FILE_GUID      = e43128a8-8692-42b6-8afa-676158578d18
+  MODULE_TYPE    = DXE_DRIVER
+  VERSION_STRING = 1.0
+
+[Binaries]
+  PE32|ULogDxe.efi|*

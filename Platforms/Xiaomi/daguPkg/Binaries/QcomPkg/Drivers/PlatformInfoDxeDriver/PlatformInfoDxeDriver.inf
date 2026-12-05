@@ -1,0 +1,9 @@
+[Defines]
+  INF_VERSION    = 0x00010005
+  BASE_NAME      = PlatformInfoDxeDriver
+  FILE_GUID      = b105211b-bbbd-4add-a3b0-d1cf4a52154c
+  MODULE_TYPE    = DXE_DRIVER
+  VERSION_STRING = 1.0
+
+[Binaries]
+  PE32|PlatformInfoDxeDriver.efi|*

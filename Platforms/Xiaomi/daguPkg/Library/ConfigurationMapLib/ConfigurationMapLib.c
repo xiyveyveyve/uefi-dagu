@@ -4,7 +4,9 @@
 
 // Kona reference values retained only for non-storage display dependencies.
 // The imported UEFI Config shim is the sole consumer-facing source of these
-// entries. Filesystem log syncing and secondary-core/display threads are off.
+// entries. Filesystem log syncing stays off, but the display thread has to run:
+// the stock DisplayDxe arms the DSI link from a worker thread, so with it
+// disabled the panel never gets a refresh and the screen stays black.
 STATIC EFI_CONFIGURATION_ENTRY_DESCRIPTOR gConfigurationDescriptor[] = {
   {"NumCpusFuseAddr", 0x5C04C},
   {"SharedIMEMBaseAddr", 0x146BF000},
@@ -12,7 +14,7 @@ STATIC EFI_CONFIGURATION_ENTRY_DESCRIPTOR gConfigurationDescriptor[] = {
   {"DloadCookieValue", 0x10},
   {"SecPagePoolCount", 0x800},
   {"NumCpus", 8},
-  {"NumActiveCores", 1},
+  {"NumActiveCores", 8},
   {"MaxCoreCnt", 8},
   {"EarlyInitCoreCnt", 1},
   {"MaxLogFileSize", 0x400000},
@@ -24,8 +26,8 @@ STATIC EFI_CONFIGURATION_ENTRY_DESCRIPTOR gConfigurationDescriptor[] = {
   {"EnableLogFsSyncInRetail", 0},
   {"EnableUefiSecAppDebugLogDump", 0},
   {"AllowNonPersistentVarsInRetail", 1},
-  {"EnableMultiThreading", 0},
-  {"EnableDisplayThread", 0},
+  {"EnableMultiThreading", 1},
+  {"EnableDisplayThread", 1},
   {"EnableDisplayImageFv", 0},
   {"EnableUfsIOC", 0},
   {"EnableSDHCSwitch", 0},

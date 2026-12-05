@@ -1,0 +1,9 @@
+[Defines]
+  INF_VERSION    = 0x00010005
+  BASE_NAME      = DisplayDxe
+  FILE_GUID      = 4138022f-06c7-4f79-9c94-7e33b511a4e7
+  MODULE_TYPE    = DXE_DRIVER
+  VERSION_STRING = 1.0
+
+[Binaries]
+  PE32|DisplayDxe.efi|*

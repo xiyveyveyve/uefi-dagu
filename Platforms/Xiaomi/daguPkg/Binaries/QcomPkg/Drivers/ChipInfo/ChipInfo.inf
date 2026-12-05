@@ -1,0 +1,9 @@
+[Defines]
+  INF_VERSION    = 0x00010005
+  BASE_NAME      = ChipInfo
+  FILE_GUID      = 10e193df-9966-44e7-b17c-59dd831e20fc
+  MODULE_TYPE    = DXE_DRIVER
+  VERSION_STRING = 1.0
+
+[Binaries]
+  PE32|ChipInfo.efi|*

@@ -1,0 +1,9 @@
+[Defines]
+  INF_VERSION    = 0x00010005
+  BASE_NAME      = PdcDxe
+  FILE_GUID      = b43c22db-6333-490c-872d-0a73439059fd
+  MODULE_TYPE    = DXE_DRIVER
+  VERSION_STRING = 1.0
+
+[Binaries]
+  PE32|PdcDxe.efi|*

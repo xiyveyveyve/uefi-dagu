@@ -1,0 +1,9 @@
+[Defines]
+  INF_VERSION    = 0x00010005
+  BASE_NAME      = SPSSDxe
+  FILE_GUID      = 5d787b6c-6254-43f5-a7a8-cb25329cf97e
+  MODULE_TYPE    = DXE_DRIVER
+  VERSION_STRING = 1.0
+
+[Binaries]
+  PE32|SPSSDxe.efi|*

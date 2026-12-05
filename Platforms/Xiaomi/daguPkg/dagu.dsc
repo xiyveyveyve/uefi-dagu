@@ -88,3 +88,43 @@
 
 [Components]
   DarwinBootPkg/Driver/DarwinBoot.inf
+
+#
+# Stock SM8250-AC binaries imported from this handset's own XBL. See
+# Binaries/manifest.json for the exact provenance of each file, and
+# Include/APRIORI.inc for the dispatch order.
+#
+[Components]
+  daguPkg/Binaries/QcomPkg/Drivers/EnvDxe/EnvDxe.inf
+  daguPkg/Binaries/QcomPkg/Drivers/SmemDxe/SmemDxe.inf
+  daguPkg/Binaries/QcomPkg/Drivers/DALSys/DALSys.inf
+  daguPkg/Binaries/QcomPkg/Drivers/HWIODxeDriver/HWIODxeDriver.inf
+  daguPkg/Binaries/QcomPkg/Drivers/ChipInfo/ChipInfo.inf
+  daguPkg/Binaries/QcomPkg/Drivers/PlatformInfoDxeDriver/PlatformInfoDxeDriver.inf
+  daguPkg/Binaries/QcomPkg/Drivers/HALIOMMU/HALIOMMU.inf
+  daguPkg/Binaries/QcomPkg/Drivers/ULogDxe/ULogDxe.inf
+  daguPkg/Binaries/QcomPkg/Drivers/CmdDbDxe/CmdDbDxe.inf
+  daguPkg/Binaries/QcomPkg/Drivers/PwrUtilsDxe/PwrUtilsDxe.inf
+  daguPkg/Binaries/QcomPkg/Drivers/NpaDxe/NpaDxe.inf
+  daguPkg/Binaries/QcomPkg/Drivers/RpmhDxe/RpmhDxe.inf
+  daguPkg/Binaries/QcomPkg/Drivers/PdcDxe/PdcDxe.inf
+  daguPkg/Binaries/QcomPkg/Drivers/VcsDxe/VcsDxe.inf
+  daguPkg/Binaries/QcomPkg/Drivers/ClockDxe/ClockDxe.inf
+  daguPkg/Binaries/QcomPkg/Drivers/SPMI/SPMI.inf
+  daguPkg/Binaries/QcomPkg/Drivers/ShmBridgeDxe/ShmBridgeDxe.inf
+  daguPkg/Binaries/QcomPkg/Drivers/ScmDxe/ScmDxe.inf
+  daguPkg/Binaries/QcomPkg/Drivers/DALTLMM/DALTLMM.inf
+  daguPkg/Binaries/QcomPkg/Drivers/PmicDxe/PmicDxe.inf
+  daguPkg/Binaries/QcomPkg/Drivers/FeatureEnablerDxe/FeatureEnablerDxe.inf
+  daguPkg/Binaries/QcomPkg/Drivers/DDRInfoDxe/DDRInfoDxe.inf
+  daguPkg/Binaries/QcomPkg/Drivers/SPI/SPI.inf
+  daguPkg/Binaries/QcomPkg/Drivers/I2C/I2C.inf
+  daguPkg/Binaries/QcomPkg/Drivers/DisplayDxe/DisplayDxe.inf
+  daguPkg/Binaries/QcomPkg/Drivers/PILProxyDxe/PILProxyDxe.inf
+  daguPkg/Binaries/QcomPkg/Drivers/PILDxe/PILDxe.inf
+  daguPkg/Binaries/QcomPkg/Drivers/SPSSDxe/SPSSDxe.inf
+  daguPkg/Binaries/QcomPkg/Drivers/CPRDxe/CPRDxe.inf
+  daguPkg/Binaries/QcomPkg/Drivers/AdcDxe/AdcDxe.inf
+  daguPkg/Binaries/QcomPkg/Drivers/TsensDxe/TsensDxe.inf
+  daguPkg/Binaries/QcomPkg/Drivers/LimitsDxe/LimitsDxe.inf
+  daguPkg/Binaries/QcomPkg/Drivers/GpiDxe/GpiDxe.inf
