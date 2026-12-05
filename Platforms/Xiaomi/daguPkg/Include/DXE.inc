@@ -80,4 +80,5 @@
   INF MdeModulePkg/Universal/Console/ConSplitterDxe/ConSplitterDxe.inf
   INF MdeModulePkg/Universal/Console/GraphicsConsoleDxe/GraphicsConsoleDxe.inf
 
-  INF UniXNUPkg/Driver/UniXNUDxe/UniXNUDxe.inf
+# UniXNUDxe and the boot applications are listed in dagu.fdf itself; adding
+# them here as well gives GenFv two files with one FILE_GUID.
