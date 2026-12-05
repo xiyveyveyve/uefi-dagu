@@ -1,0 +1,12 @@
+[Defines]
+  INF_VERSION    = 0x00010005
+  BASE_NAME      = QcomWDogDxe
+  FILE_GUID      = 040e1e61-0afb-411b-9ec9-00f3fc59cc13
+  MODULE_TYPE    = DXE_DRIVER
+  VERSION_STRING = 1.0
+
+[Binaries]
+  PE32|QcomWDogDxe.efi|*
+
+[Depex]
+  TRUE

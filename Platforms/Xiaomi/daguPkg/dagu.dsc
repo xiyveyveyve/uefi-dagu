@@ -102,6 +102,7 @@
 #
 [Components]
   daguPkg/Binaries/QcomPkg/Drivers/EnvDxe/EnvDxe.inf
+  daguPkg/Binaries/QcomPkg/Drivers/QcomWDogDxe/QcomWDogDxe.inf
   daguPkg/Binaries/QcomPkg/Drivers/SmemDxe/SmemDxe.inf
   daguPkg/Binaries/QcomPkg/Drivers/DALSys/DALSys.inf
   daguPkg/Binaries/QcomPkg/Drivers/HWIODxeDriver/HWIODxeDriver.inf

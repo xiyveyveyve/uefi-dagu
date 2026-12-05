@@ -25,6 +25,10 @@
   INF MdeModulePkg/Universal/BdsDxe/BdsDxe.inf
 
   INF daguPkg/Binaries/QcomPkg/Drivers/EnvDxe/EnvDxe.inf
+  # QcomWDogDxe must come up before anything that can hang: ABL leaves with the
+  # PMIC watchdog enabled ("QcomChargerDxe:: ChargerPlatform_Init Enabled WDOG."),
+  # and a HARD RESET by PS_HOLD is what a starved PMIC watchdog looks like.
+  INF daguPkg/Binaries/QcomPkg/Drivers/QcomWDogDxe/QcomWDogDxe.inf
   INF daguPkg/Binaries/QcomPkg/Drivers/SmemDxe/SmemDxe.inf
   INF daguPkg/Binaries/QcomPkg/Drivers/DALSys/DALSys.inf
   INF daguPkg/Binaries/QcomPkg/Drivers/HWIODxeDriver/HWIODxeDriver.inf
