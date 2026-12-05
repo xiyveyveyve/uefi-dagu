@@ -43,6 +43,12 @@
   gEfiMdeModulePkgTokenSpaceGuid.PcdResetOnMemoryTypeInformationChange|FALSE
   gEfiMdeModulePkgTokenSpaceGuid.PcdCapsuleInRamSupport|FALSE
   gUniXNUPkgTokenSpaceGuid.PcdUniXNUDebugLevel|0x80000000
+  # The platform default (0x8007EE0F) drops DEBUG_INFO and DEBUG_LOAD, which is
+  # most of what a bring-up needs and also the first thing that ever calls
+  # SerialPortWrite. With no record written the ramoops header stays invalid and
+  # Linux exports nothing, so a black panel left no evidence at all.
+  gEfiMdePkgTokenSpaceGuid.PcdDebugPrintErrorLevel|0x80000FFF
+
 
 [PcdsFeatureFlag]
   gEfiMdeModulePkgTokenSpaceGuid.PcdSupportUpdateCapsuleReset|FALSE
