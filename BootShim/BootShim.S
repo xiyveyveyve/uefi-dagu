@@ -38,7 +38,34 @@ _CopyLoop:
   ldr   x5, =FD_BASE
 
 _Entry:
-  /* Same reason as _Start: no console write before the MMU owns this window. */
+  /* Probe: if the ramoops console still holds an invalid header, publish a
+     minimal valid Linux persistent_ram record. MMU and D-cache are off here,
+     so this is a plain DDR store plus one line clean, and it proves the shim
+     ran even when everything after it dies. Once the header is valid this
+     leaves it alone, so firmware's RamoopsSerialPortLib keeps appending
+     behind the probe instead of losing records to it. */
+  ldr   x6,  =0xB0000000
+  ldr   w7,  [x6, #0]
+  ldr   w11, =0x43474244
+  cmp   w7,  w11
+  beq   _ProbeDone
+  str   w11, [x6, #0]
+  mov   w7,  #4
+  str   w7,  [x6, #4]
+  str   w7,  [x6, #8]
+  ldr   w7,  =0x4D494853          /* "SHIM" */
+  str   w7,  [x6, #12]
+  dsb   sy
+  mrs   x9,  ctr_el0
+  ubfx  x9,  x9, #16, #4
+  mov   x10, #4
+  lsl   x9,  x10, x9
+  sub   x10, x9, #1
+  bic   x8,  x6, x10
+  dc    cvac, x8
+  dsb   sy
+
+_ProbeDone:
   /* Publish the copied instructions before executing them. */
   dsb   sy
   mrs   x9, ctr_el0
