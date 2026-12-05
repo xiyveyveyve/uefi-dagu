@@ -1,0 +1,22 @@
+__pycache__
+.vscode
+Build
+Conf
+
+bootpayload.bin
+BootShim.bin
+BootShim.elf
+
+Mu-*.*
+*:Zone.Identifier
+
+# Local umi build/test artifacts and private inputs.
+.DS_Store
+*.pyc
+*.obj
+*.o
+.test-*
+.rpmh-test-*/
+/Platforms/Xiaomi/umiPkg/FdtBlob/
+/.cache/
+/out/
