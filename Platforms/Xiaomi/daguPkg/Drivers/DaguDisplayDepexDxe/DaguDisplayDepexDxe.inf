@@ -1,0 +1,20 @@
+[Defines]
+  INF_VERSION                    = 0x0001001B
+  BASE_NAME                      = DaguDisplayDepexDxe
+  FILE_GUID                      = 6C1B2E44-3A7D-4F18-8E25-B9D4C7A16E53
+  MODULE_TYPE                    = DXE_DRIVER
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = DaguDisplayDepexDxeEntry
+
+[Sources]
+  DaguDisplayDepexDxe.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+
+[Depex]
+  TRUE
+
+[LibraryClasses]
+  UefiBootServicesTableLib
+  UefiDriverEntryPoint

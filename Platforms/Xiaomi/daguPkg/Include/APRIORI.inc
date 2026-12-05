@@ -52,6 +52,8 @@ APRIORI DXE {
   INF daguPkg/Binaries/QcomPkg/Drivers/SPI/SPI.inf
   INF daguPkg/Binaries/QcomPkg/Drivers/I2C/I2C.inf
 
+  INF daguPkg/Drivers/DaguDisplayDepexDxe/DaguDisplayDepexDxe.inf
+
 !if $(USE_CUSTOM_DISPLAY_DRIVER) == 1
   INF daguPkg/Binaries/QcomPkg/Drivers/DisplayDxe/DisplayDxe.inf
 !else

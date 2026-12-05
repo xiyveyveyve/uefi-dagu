@@ -125,6 +125,7 @@
   daguPkg/Binaries/QcomPkg/Drivers/DDRInfoDxe/DDRInfoDxe.inf
   daguPkg/Binaries/QcomPkg/Drivers/SPI/SPI.inf
   daguPkg/Binaries/QcomPkg/Drivers/I2C/I2C.inf
+  daguPkg/Drivers/DaguDisplayDepexDxe/DaguDisplayDepexDxe.inf
   daguPkg/Binaries/QcomPkg/Drivers/DisplayDxe/DisplayDxe.inf
   daguPkg/Binaries/QcomPkg/Drivers/PILProxyDxe/PILProxyDxe.inf
   daguPkg/Binaries/QcomPkg/Drivers/PILDxe/PILDxe.inf
