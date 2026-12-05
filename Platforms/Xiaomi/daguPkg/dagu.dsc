@@ -13,7 +13,7 @@
   BUILD_TARGETS                  = DEBUG
   SKUID_IDENTIFIER               = DEFAULT
   FLASH_DEFINITION               = daguPkg/dagu.fdf
-  USE_CUSTOM_DISPLAY_DRIVER      = 1
+  USE_CUSTOM_DISPLAY_DRIVER = 1
   SOC_TYPE                       = 2
 
 !include KonaPkg/KonaPkg.dsc.inc
@@ -128,3 +128,4 @@
   daguPkg/Binaries/QcomPkg/Drivers/TsensDxe/TsensDxe.inf
   daguPkg/Binaries/QcomPkg/Drivers/LimitsDxe/LimitsDxe.inf
   daguPkg/Binaries/QcomPkg/Drivers/GpiDxe/GpiDxe.inf
+  daguPkg/Binaries/QcomPkg/Drivers/UFSDxe/UFSDxe.inf

@@ -43,6 +43,8 @@ APRIORI DXE {
   INF daguPkg/Binaries/QcomPkg/Drivers/FeatureEnablerDxe/FeatureEnablerDxe.inf
   INF daguPkg/Binaries/QcomPkg/Drivers/DDRInfoDxe/DDRInfoDxe.inf
 
+  INF daguPkg/Binaries/QcomPkg/Drivers/UFSDxe/UFSDxe.inf
+
   INF MdeModulePkg/Universal/Disk/UnicodeCollation/EnglishDxe/EnglishDxe.inf
   INF MdeModulePkg/Universal/Disk/DiskIoDxe/DiskIoDxe.inf
   INF FatPkg/EnhancedFatDxe/Fat.inf

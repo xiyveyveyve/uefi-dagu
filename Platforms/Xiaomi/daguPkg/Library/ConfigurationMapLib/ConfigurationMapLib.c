@@ -32,6 +32,7 @@ STATIC EFI_CONFIGURATION_ENTRY_DESCRIPTOR gConfigurationDescriptor[] = {
   {"EnableDisplayThread", 1},
   {"EnableDisplayImageFv", 0},
   {"EnableUfsIOC", 1},
+  {"UfsSmmuConfigForOtherBootDev", 1},
   {"EnableSDHCSwitch", 0},
   {"USBHS1_Config", 0}
 };
