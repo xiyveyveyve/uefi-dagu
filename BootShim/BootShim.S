@@ -28,9 +28,15 @@ _StackSize:
 #endif
 
 _Start:
-  /* The dagu ramoops window is reached by the DXE DebugLib once the MMU and
-     the uncached mapping exist. Touching it here, before either, asks for
-     a cache maintenance operation on memory the ABL did not map for us. */
+  /* BISECT BUILD. Text offset is now zero, so if the bootloader enters this
+     image at all it enters right here. Stop before touching anything: a unit
+     that stays dark and does not return to Android has proven the entry, and
+     a unit that comes back in under a minute has proven the opposite even
+     with the header corrected. Reverse with the next observation. */
+  wfi
+  b     _Start
+
+  /* Original entry sequence, restored when the bisect is reversed. */
   mov   x4, x1
   ldr   x5, =FD_BASE
   cmp   x4, x5
